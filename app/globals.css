@@ -16,3 +16,6 @@
 .drop.selected>span{background:#2563eb;color:#fff}
 .source-card{border-color:#345fa8;background:#142b50}
 .source-card small{color:#a9c7f4}
+.stage-intro{background:#123b70}
+.stage-intro:after{border-color:#315b94;box-shadow:0 0 0 43px #123b70,0 0 0 44px #224f86}
+.stage-intro>p{color:#bfdbfe}

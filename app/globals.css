@@ -24,3 +24,20 @@
 .brand span{background:#bfdbfe;color:#123b70}
 .privacy{color:#dbeafe}
 .privacy i{background:#93c5fd;box-shadow:0 0 0 4px rgba(147,197,253,.18)}
+:root{--ink:#123b70;--muted:#607899;--line:#cfddf0;--paper:#f3f7fc;--lime:#bfdbfe;--blue:#2563eb}
+.stage{border-color:#c5d8f0;box-shadow:0 20px 55px rgba(37,99,235,.09)}
+.panel{background:#fff}
+.toggle{background:#eef5ff;border-color:#cbdcf8}
+.toggle button{color:#5d78a0}
+.toggle button.active{box-shadow:0 2px 9px #c7d9f2}
+.field-row input,.input-panel textarea{background:#f8fbff}
+.field-row input:focus,.input-panel textarea:focus{border-color:#4f86df;box-shadow:0 0 0 3px #e1edff}
+.divider{color:#7892b4}
+.drop{border-color:#a9c4e6;background:#f8fbff}
+.drop>span{background:#e2edfb;color:#2563eb}
+.or{color:#7892b4}
+.secondary{color:#315b88}
+.output-stage{border-color:#c5d8f0;box-shadow:0 20px 55px rgba(37,99,235,.09)}
+.output-head p{color:#2563eb}
+.report{color:#264568}
+.report th{background:#eef5ff}

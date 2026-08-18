@@ -36,5 +36,6 @@ yarn-error.log*
 
 /dist/
 /.wrangler/
+/\.gh-config/
 /outputs/
 /work/

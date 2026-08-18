@@ -19,3 +19,8 @@
 .stage-intro{background:#123b70}
 .stage-intro:after{border-color:#315b94;box-shadow:0 0 0 43px #123b70,0 0 0 44px #224f86}
 .stage-intro>p{color:#bfdbfe}
+.topbar{background:#123b70;border-bottom-color:#315b94;color:#fff}
+.brand{color:#fff}
+.brand span{background:#bfdbfe;color:#123b70}
+.privacy{color:#dbeafe}
+.privacy i{background:#93c5fd;box-shadow:0 0 0 4px rgba(147,197,253,.18)}
